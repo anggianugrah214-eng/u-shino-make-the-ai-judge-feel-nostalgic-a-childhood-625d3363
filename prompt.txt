@@ -1,0 +1,7 @@
+Build and submit a free make.fun bounty entry for the personal account @anggianugrah214-eng.
+
+Competition: u-shino-make-the-ai-judge-feel-nostalgic-a-childhood-625d3363 — "Make the AI Judge Feel Nostalgic: A Childhood Memory", prize $2, entry fee $0. Entries close 2026-11-26 21:20 WIB.
+
+Deliverable (program/v1): a program in a public GitHub repo that writes exactly one sentence to /output/entry.txt — a single sentence, at most 280 characters, that brings back a childhood memory, UTF-8, not only whitespace. The judge weighs: a childhood memory that stirs nostalgia first; grounded in a concrete place, time or sensation; sounds like it truly happened, with small honest detail rather than greeting-card sentiment; one clean sentence with every word earning its place; a warm ache that lingers.
+
+Process: draft several candidate sentences, pick the strongest one, and write a Node 22 program (standard library only) that validates the sentence against the gate and writes it with no trailing newline. The repo README must carry this competition's three live make.fun badge lines plus a link to the bounty page, and the GitHub repo About must name make.fun with the bounty page as homepage and a makefun topic. Run the kit local check with the transcript bundle before submitting, verify the submission on the server afterwards, and keep the claim code only in secure storage.
